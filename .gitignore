@@ -1,0 +1,17 @@
+# Xcode
+.DS_Store
+*.xcuserstate
+xcuserdata/
+build/
+DerivedData/
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+
+# Swift
+.build/
+.swiftpm/
+
+# Misc
+*.mov
+*.mp4
+*.dmg
