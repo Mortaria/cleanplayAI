@@ -7,11 +7,26 @@ DerivedData/
 *.xcodeproj/project.xcworkspace/
 *.xcodeproj/xcuserdata/
 
-# Swift
+# Swift / SwiftPM
 .build/
 .swiftpm/
+Package.resolved
 
-# Misc
+# Generated / Temporary
 *.mov
 *.mp4
 *.dmg
+*.log
+*.tmp
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Archives / Legacy
+archive/
+
+# Tools output
+tools/analysis/output/

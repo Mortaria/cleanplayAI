@@ -1,72 +1,89 @@
 # CleanPlayAI
 
-**A messy, single-file SwiftUI monolith.**
+> A deliberate, messy, single-file SwiftUI monolith exploring real-world labor, gambling psychology, and education.
 
-Play-to-earn trash hunting in Los Angeles with real camera proof, deep economy, factions, and a gambling district — all in one file.
+[![Swift](https://img.shields.io/badge/Swift-5.9+-orange.svg)](https://swift.org)
+[![Platform](https://img.shields.io/badge/platform-iOS%2017%2B-blue.svg)](https://developer.apple.com/ios/)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Status](https://img.shields.io/badge/status-active%20experiment-critical.svg)](#)
 
-> "The streets remember every step. The Red Saint is always watching."
+**CleanPlayAI** is a play-to-earn system where the primary way to earn is by cleaning real streets in Los Angeles, documented with video proof. That money can then be risked in three sophisticated, educational games inside The Hydra Grand.
 
-## Current Vision (as of June 2026)
+The entire application exists in **one Swift file**.
 
-- **Messy monolith** — everything lives in one big `.swift` file
-- **Easy to learn on the surface**, rich and chaotic underneath
-- **Educational** — especially around risk, probability, money psychology, and real-world economics
-- **Three core games** in The Hydra Grand (the casino district)
-- All games are **free to play**
-- You can bet money you **actually earned** from cleaning real streets (play-to-earn in real life)
-- Optional "skin in the game" — bet what you've earned (future: real money deposits with proper disclaimers)
+## Why This Exists
 
-## The Three Games (Work in Progress)
+Most play-to-earn projects are extractive.  
+Most gambling products are predatory.  
+Most educational games are boring.
 
-1. **The Risk Ladder** — Push-your-luck game. Teaches when to stop and expected value.
-2. **Rarity Bazaar** — Auction/market game. Teaches psychology, information asymmetry, and winner's curse.
-3. **The Long Con** — Longer-form game about compound thinking and bankroll management.
-
-The goal is for these games to be genuinely fun *and* genuinely educational about gambling and money.
+We are trying to build something that is honest about all three.
 
 ## Core Loop
 
-Real streets → Film proof → Earn money + rare items → Spend or gamble that money in The Hydra Grand → (Optional) Cash out or use winnings for real impact.
+```
+Real Streets → Video Proof → Earned Capital → The Three Games → (Optional) Cash Out or Real Impact
+```
 
-## How to Run
+## The Three Games
 
-### Recommended: Xcode
-1. Create a new iOS App project in Xcode.
-2. Delete the default files.
-3. Add `CleanPlayAI.swift` to the project.
-4. Add the required privacy keys in `Info.plist` (camera, microphone, photo library).
-5. Run on a physical device (best on iPhone 17 Pro or newer).
+| Game              | Core Lesson                        | Style                  | Status     |
+|-------------------|------------------------------------|------------------------|------------|
+| **Risk Ladder**   | When to stop (negative EV)         | Push-your-luck         | Playable   |
+| **Rarity Bazaar** | Market psychology & winner's curse | Auction / Trading      | In Design  |
+| **The Long Con**  | Compounding vs short-term thinking | Multi-round strategy   | In Design  |
 
-### Swift Playgrounds
-Paste the entire contents of `CleanPlayAI.swift` into a new App project.
+All games are free. You may only bet money you have earned from documented real-world cleaning (or future real deposits, with heavy friction and disclaimers).
 
-**Note:** Full camera + video recording only works properly in a real Xcode build.
+## Architecture
 
-## Key Features
+This project is a **deliberate monolith**.
 
-- Hunter vs Gatherer faction system (chosen at the very first launch)
-- Full economy (10-tier rarity trash + high-value raw materials)
-- The Vault + Egyptian Sanctum (dramatic jump-cut)
-- The Hydra Grand (MGM-style location with the three games)
-- Saint Algorithm (on-device personalization)
-- Referral NFTs
-- Real video proof recording for earnings
+See the full rationale and trade-off analysis:
 
-## Philosophy
+- [ADR-001: Monolithic Architecture](docs/decisions/001-monolithic-architecture.md)
+- [Philosophy](docs/PHILOSOPHY.md)
 
-Stupid simple to use.  
-Deep and messy underneath.  
-Educational about dangerous and beautiful systems.
+We believe that for this specific creative + educational goal, forcing the entire system to live in one file produces better results than traditional modular architecture.
 
-## Status
+## Project Structure
 
-This is an active creative/technical artifact.  
-It is intentionally a monolith. It is intentionally a little unhinged.
+```
+.
+├── CleanPlayAI.swift          # The entire application (the monolith)
+├── docs/
+│   ├── PHILOSOPHY.md
+│   └── decisions/
+│       └── 001-monolithic-architecture.md
+├── tools/                     # Analysis & quant tooling (future)
+├── archive/                   # Historical versions
+└── README.md
+```
+
+## Getting Started
+
+See the [How to Run](#how-to-run) section in the full documentation (or just open the `.swift` file in Xcode or Swift Playgrounds).
+
+**Recommended experience:** Physical iPhone 17 Pro or newer running the latest iOS.
+
+## Current Status
+
+This is an active, evolving experiment.
+
+The highest priority right now is making the three games genuinely fun while remaining educationally honest.
+
+## Contributing
+
+We welcome contributions, but please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
+
+Because of the monolith, large changes require discussion.
 
 ## License
 
-Free to use, study, remix, and break.
+MIT — do what you want with it.
 
 ---
 
-Built with too much ambition and not enough files.
+**Built with excessive ambition and insufficient files.**
+
+The Red Saint is always watching.
